@@ -1,5 +1,20 @@
 [
   {
+    "id": "trk-GPUg7n8-M6o-1795772241794",
+    "videoId": "GPUg7n8-M6o",
+    "title": "Heather (Official )",
+    "artist": "Conan Gray",
+    "duration": 216,
+    "album": "Cloud Vault",
+    "genre": "Stereo",
+    "bitrate": "192 kbps",
+    "format": "mp3",
+    "coverUrl": "https://i.ytimg.com/vi/GPUg7n8-M6o/hqdefault.jpg",
+    "streamUrl": "/api/tracks/stream?file=heather-official-1795772263.mp3",
+    "cdnUrl": "https://github.com/Nohart111/aurasound-music-data/releases/download/tracks-v1/heather-official-1795772263.mp3",
+    "dateAdded": "2026-11-27T09:38:00Z"
+  },
+  {
     "id": "trk-SlPhMPnQ58k-1795772188641",
     "videoId": "SlPhMPnQ58k",
     "title": "Memories",
