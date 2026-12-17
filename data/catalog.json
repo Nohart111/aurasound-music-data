@@ -1,5 +1,20 @@
 [
   {
+    "id": "trk-9wjSq_YU3wc-1797508168307",
+    "videoId": "9wjSq_YU3wc",
+    "title": "HOA TRONG ĐÁ - ANH YÊU EM - NÁT TAN CÕI LÒNG | Jack - J97",
+    "artist": "Lưu Niên",
+    "duration": 311,
+    "album": "Cloud Vault",
+    "genre": "Stereo",
+    "bitrate": "192 kbps",
+    "format": "mp3",
+    "coverUrl": "https://i.ytimg.com/vi/9wjSq_YU3wc/hqdefault.jpg",
+    "streamUrl": "/api/tracks/stream?file=hoa-trong-da-anh-yeu-em-nat-tan-coi-long-jack-j97-1797508194.mp3",
+    "cdnUrl": "https://github.com/Nohart111/aurasound-music-data/releases/download/tracks-v1/hoa-trong-da-anh-yeu-em-nat-tan-coi-long-jack-j97-1797508194.mp3",
+    "dateAdded": "2026-12-17T11:50:16Z"
+  },
+  {
     "id": "trk-oCXDT0S1kLU-1797508036920",
     "videoId": "oCXDT0S1kLU",
     "title": "DĨ VÃNG NHẠT NHOÀ Remake",
