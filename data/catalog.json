@@ -1,5 +1,20 @@
 [
   {
+    "id": "trk-boKJ5XDs_mY-1797508260893",
+    "videoId": "boKJ5XDs_mY",
+    "title": "JACK",
+    "artist": "J97 | LƯU NIÊN | Album TAM THÁI TỬ - Track No.4",
+    "duration": 194,
+    "album": "Cloud Vault",
+    "genre": "Stereo",
+    "bitrate": "192 kbps",
+    "format": "mp3",
+    "coverUrl": "https://i.ytimg.com/vi/boKJ5XDs_mY/hqdefault.jpg",
+    "streamUrl": "/api/tracks/stream?file=jack-1797508291.mp3",
+    "cdnUrl": "https://github.com/Nohart111/aurasound-music-data/releases/download/tracks-v1/jack-1797508291.mp3",
+    "dateAdded": "2026-12-17T11:51:47Z"
+  },
+  {
     "id": "trk-9wjSq_YU3wc-1797508168307",
     "videoId": "9wjSq_YU3wc",
     "title": "HOA TRONG ĐÁ - ANH YÊU EM - NÁT TAN CÕI LÒNG | Jack - J97",
