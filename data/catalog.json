@@ -1,18 +1,18 @@
 [
   {
-    "id": "trk-boKJ5XDs_mY-1797508260893",
-    "videoId": "boKJ5XDs_mY",
+    "id": "trk-vLa5jvCJMGk-1797508313135",
+    "videoId": "vLa5jvCJMGk",
     "title": "JACK",
-    "artist": "J97 | LƯU NIÊN | Album TAM THÁI TỬ - Track No.4",
-    "duration": 194,
+    "artist": "J97 | NGƯỜI DƯNG | Album TAM THÁI TỬ - Track No.2",
+    "duration": 227,
     "album": "Cloud Vault",
     "genre": "Stereo",
     "bitrate": "192 kbps",
     "format": "mp3",
-    "coverUrl": "https://i.ytimg.com/vi/boKJ5XDs_mY/hqdefault.jpg",
-    "streamUrl": "/api/tracks/stream?file=jack-1797508291.mp3",
-    "cdnUrl": "https://github.com/Nohart111/aurasound-music-data/releases/download/tracks-v1/jack-1797508291.mp3",
-    "dateAdded": "2026-12-17T11:51:47Z"
+    "coverUrl": "https://i.ytimg.com/vi/vLa5jvCJMGk/hqdefault.jpg",
+    "streamUrl": "/api/tracks/stream?file=jack-1797508375.mp3",
+    "cdnUrl": "https://github.com/Nohart111/aurasound-music-data/releases/download/tracks-v1/jack-1797508375.mp3",
+    "dateAdded": "2026-12-17T11:54:13Z"
   },
   {
     "id": "trk-9wjSq_YU3wc-1797508168307",
