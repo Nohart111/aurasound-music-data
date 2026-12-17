@@ -1,5 +1,20 @@
 [
   {
+    "id": "trk-oCXDT0S1kLU-1797508036920",
+    "videoId": "oCXDT0S1kLU",
+    "title": "DĨ VÃNG NHẠT NHOÀ Remake",
+    "artist": "HÀ NHI ft TRUNG NGON",
+    "duration": 219,
+    "album": "Cloud Vault",
+    "genre": "Stereo",
+    "bitrate": "192 kbps",
+    "format": "mp3",
+    "coverUrl": "https://i.ytimg.com/vi/oCXDT0S1kLU/hqdefault.jpg",
+    "streamUrl": "/api/tracks/stream?file=di-vang-nhat-nhoa-remake-1797508065.mp3",
+    "cdnUrl": "https://github.com/Nohart111/aurasound-music-data/releases/download/tracks-v1/di-vang-nhat-nhoa-remake-1797508065.mp3",
+    "dateAdded": "2026-12-17T11:48:01Z"
+  },
+  {
     "id": "trk-GPUg7n8-M6o-1795772241794",
     "videoId": "GPUg7n8-M6o",
     "title": "Heather (Official )",
